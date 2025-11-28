@@ -1,0 +1,19 @@
+project_Name : bill payment
+Description: division of  bill amount among flatmates to pay their amount share and creating pdf and store their data in database locally
+objects:
+       Bill:
+            amount
+            period
+       flatmates:
+            name
+            days
+            pays()
+       pdf_generator:
+            flatmates
+            bill
+       store_in_database:
+            flatmates
+            bill
+
+
+
